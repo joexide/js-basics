@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#Div {
+    padding: 10px 20px;
+    background-color: green;
+    border-radius: 15px;
+    width: 200px;
+    height: 50px;
+    border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#Button {
+    color: white;
+    padding: 10px 20px; /*sus-jos 10px, dreapta-stanga 20px*/
+    font-size: 16px;
+    cursor: pointer;
+    background-color: red;
+}
+
+#Mode {
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: white;
+}
+body.day {
+    background-color: white;
+    color: black;
+}
+
+body.night {
+    background-color: black;
+    color: white;
+}
